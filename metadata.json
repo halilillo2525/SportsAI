@@ -1,0 +1,6 @@
+{
+  "name": "SportsAI",
+  "description": "AI-powered combat sports coach for boxing, Muay Thai, and MMA with live AI coaching, structured drill generation, form photo analysis, and an interactive round timer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
